@@ -1,5 +1,7 @@
 # Inquiry Desk — FYEO Statistics Demo
 
+**[Launch the live interactive demo](https://syed-ahmed0.github.io/fyeo-stats-demo/)** · No login or installation required.
+
 A full-stack portfolio demonstration of a student-services inquiry tracking workflow. Staff can record anonymous interactions, select multiple inquiry topics, inspect trends, and export records for reporting.
 
 ## Why it exists
@@ -29,7 +31,7 @@ python -m http.server 4173 --bind 127.0.0.1 --directory web
 
 Open [http://127.0.0.1:4173](http://127.0.0.1:4173). Fictional sample records are generated on first launch; new entries are saved in the browser. Use **Sheets & export → Reset fictional demo data** to restore the initial dataset.
 
-The `web/` directory is self-contained and can be published as a static GitHub Pages site. Browser-only mode does not require a database, credentials, or external service.
+The `web/` directory is self-contained. The [live GitHub Pages demo](https://syed-ahmed0.github.io/fyeo-stats-demo/) is deployed from the `gh-pages` branch (root). Browser-only mode does not require a database, credentials, or external service. The deployed site has been manually verified for inquiry entry, dashboard updates, record filters, CSV download, persistence after refresh, and resetting sample data.
 
 ### Full-stack mode
 
