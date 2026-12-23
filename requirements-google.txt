@@ -1,2 +1,0 @@
--r requirements.txt
-google-auth[requests]>=2.35,<3

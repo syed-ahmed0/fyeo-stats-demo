@@ -1,6 +1,0 @@
-{
-  "name": "fyeo-stats-demo",
-  "private": true,
-  "type": "module",
-  "scripts": {"test": "node --test tests/data.test.js"}
-}
