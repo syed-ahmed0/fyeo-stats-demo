@@ -1,6 +1,8 @@
 # Inquiry Desk — FYEO Statistics Demo
 
-**[Launch the live interactive demo](https://syed-ahmed0.github.io/fyeo-stats-demo/)** · No login or installation required.
+**[▶ Launch the live interactive demo](https://syed-ahmed0.github.io/fyeo-stats-demo/)** · No login or installation required.
+
+**Try it in under a minute:** Log a fictional walk-in or telephone inquiry, choose its topics, and see the dashboard and spreadsheet preview update. Explore the records or download a CSV. The online demo stores sample data in your browser; the optional server and Google Sheets integration are documented below.
 
 A full-stack portfolio demonstration of a student-services inquiry tracking workflow. Staff can record anonymous interactions, select multiple inquiry topics, inspect trends, and export records for reporting.
 
